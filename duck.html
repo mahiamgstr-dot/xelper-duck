@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Interview Duck | xelper</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #1a1026;
+      color: #f4eefb;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      text-align: center;
+      padding: 32px 20px 16px;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header h1 span { color: #b48cff; }
+
+    header p {
+      margin-top: 8px;
+      font-size: 1rem;
+      color: #c9b8e6;
+    }
+
+    .viewer {
+      flex: 1;
+      width: min(1200px, 94vw);
+      margin: 0 auto;
+      min-height: 70vh;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #251836;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .viewer iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 70vh;
+      border: 0;
+      display: block;
+    }
+
+    .hint {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #9d8bbd;
+      padding: 12px 20px 0;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #7d6c99;
+      padding: 24px 20px 28px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>The <span>Interview</span> Duck</h1>
+    <p>The hero item of the Purple Question Box</p>
+  </header>
+
+  <main class="viewer">
+    <iframe
+      src="https://my.spline.design/untitled-MsPCRwaZzyFL4nn3arXBobvb/"
+      title="The Interview Duck 3D model"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </main>
+
+  <p class="hint">Drag to rotate · Scroll or pinch to zoom</p>
+
+  <footer>
+    Concept by [Team name] · HTW Berlin Promptathon WS 2026/27 · Partner: xelper
+  </footer>
+
+</body>
+</html>
